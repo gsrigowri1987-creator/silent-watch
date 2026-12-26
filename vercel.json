@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/SILENT-WATCH.html"
+    }
+  ]
+}
